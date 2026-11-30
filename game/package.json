@@ -1,0 +1,22 @@
+{
+  "name": "sonic-sprint-phaser",
+  "version": "1.0.0",
+  "private": true,
+  "description": "16-bit Sonic Mania-inspired 2D platformer built with Phaser 3, TypeScript, and Vite",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "phaser": "^3.88.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0"
+  },
+  "overrides": {
+    "rollup": "4.34.0"
+  }
+}

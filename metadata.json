@@ -1,0 +1,6 @@
+{
+  "name": "Sonic Sprint",
+  "description": "16-bit Phaser 3 platformer fan game inspired by Sonic Mania with momentum physics, slopes, loops, rings, badniks, and touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
